@@ -1,0 +1,18 @@
+body {
+    height: 100vh;
+}
+.bg-section {
+    background: url('https://clipart-library.com/images/di9rk5KAT.jpg') no-repeat center center/cover;
+    height: calc(100vh - 80px);
+}
+.bg-overlay {
+    background: rgba(0,0,0,0.5);
+    height: 100%;
+}
+.login-box {
+    width: 350px;
+    background: rgba(0,0,0,0.6);
+}
+.login-box input {
+    height: 45px;
+}

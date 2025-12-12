@@ -1,0 +1,16 @@
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.bg-section {
+    background: url('https://clipart-library.com/images/di9rk5KAT.jpg') no-repeat center center/cover;
+    height: calc(100vh - 80px);
+}
+
+.bg-overlay {
+    background: rgba(0,0,0,0.5);
+    height: 100%;
+    padding-top: 20px;
+}
